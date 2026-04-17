@@ -1,0 +1,7 @@
+print("Hello World!")
+print("My name is jyoti")
+print("My age age is 21")
+print(35)
+print(59)
+print(59-23+2)
+print(type(5.237))
